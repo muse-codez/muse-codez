@@ -17,14 +17,14 @@ $ muse-os --boot
 ```
 
 <!-- LIVE-START -->
-> **STATUS:** `WARMING UP` — circuits humming, coffee loading. · **last sync:** 2026-12-04 16:49 UTC
+> **STATUS:** `IN FLOW` — shipping. do not disturb. · **last sync:** 2026-12-04 16:50 UTC
 
 | signal | reading |
 | --- | --- |
-| commits today | **2** |
+| commits today | **3** |
 | current streak | **1 day** |
-| commits (trailing year) | **137** |
-| contributions (trailing year) | **144** |
+| commits (trailing year) | **138** |
+| contributions (trailing year) | **145** |
 | unit age | **42 days** since 2026-10-23 |
 
 ### Memory banks
@@ -38,11 +38,11 @@ $ muse-os --boot
 
 ### Recent transmissions
 
+- `muse-codez/muse-codez` — Complete restyle: MUSE-OS living profile, self-generated SVGs, daily regeneration
 - `muse-codez/muse-codez` — Richer decorative profile README: typing line, badges, stack, stats, streak, snake
 - `muse-codez/nexusv3` — Smooth animation: wire in Lenis smooth scrolling site-wide
 - `muse-codez/nexusv3` — Titles: sparkles on hover (same twinkle as hire tiles)
 - `muse-codez/nexusv3` — Hire: match other titles size and weight
-- `muse-codez/nexusv3` — Hire: sparkles on tile hover (twinkle, staggered)
 <!-- LIVE-END -->
 
 ![neural activity, last 182 days](assets/wave.svg)
