@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0d0217"/><stop offset=".55" stop-color="#2a0a4a"/><stop offset="1" stop-color="#0d0217"/>
+</linearGradient>
+<linearGradient id="vio" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#e879f9"/>
+</linearGradient>
+<radialGradient id="core" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#e879f9" stop-opacity=".9"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="380" fill="url(#bg)"/>
+<g stroke="#7c3aed" stroke-opacity=".14"><path d="M0 95H1200M0 190H1200M0 285H1200M150 0V380M450 0V380M750 0V380M1050 0V380"/></g>
+<circle cx="600" cy="170" r="150" fill="url(#core)"><animate attributeName="r" values="130;165;130" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="170" r="120" fill="none" stroke="#a855f7" stroke-opacity=".5" stroke-dasharray="4 10">
+<animateTransform attributeName="transform" type="rotate" from="0 600 170" to="360 600 170" dur="24s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="170" r="88" fill="none" stroke="#e879f9" stroke-opacity=".35" stroke-dasharray="2 8">
+<animateTransform attributeName="transform" type="rotate" from="360 600 170" to="0 600 170" dur="14s" repeatCount="indefinite"/></circle>
+<g font-family="monospace" font-weight="bold" text-anchor="middle">
+<text x="604" y="188" font-size="92" fill="#e879f9" opacity=".55">MUSE-CODEZ<animate attributeName="opacity" values=".55;.05;.55" dur="3.7s" repeatCount="indefinite"/></text>
+<text x="596" y="188" font-size="92" fill="#7c3aed" opacity=".55">MUSE-CODEZ<animate attributeName="opacity" values=".05;.55;.05" dur="3.7s" repeatCount="indefinite"/></text>
+<text x="600" y="188" font-size="92" fill="#ffffff">MUSE-CODEZ</text>
+</g>
+<text x="600" y="238" font-family="monospace" font-size="22" fill="#c084fc" text-anchor="middle" letter-spacing="6">LIVING PROFILE // v2</text>
+<text x="600" y="272" font-family="monospace" font-size="15" fill="#8b7bb8" text-anchor="middle">this readme is alive. it rewrites itself every day.</text>
+<rect x="0" y="0" width="1200" height="26" fill="#a855f7" opacity=".12"><animate attributeName="y" values="-30;380" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="468" y="300" width="14" height="24" fill="#e879f9"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="490" y="320" font-family="monospace" font-size="18" fill="#e9d5ff">_booting muse-os…</text>
+</svg>
