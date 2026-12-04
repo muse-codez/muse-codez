@@ -4,5 +4,5 @@
 <g><rect x="252" y="86" width="136" height="110" rx="14" fill="#a855f7"/><rect x="282" y="58" width="76" height="34" rx="8" fill="#a855f7"/><circle cx="320" cy="52" r="10" fill="#e879f9"><animate attributeName="r" values="8;12;8" dur="1.6s" repeatCount="indefinite"/></circle><line x1="320" y1="42" x2="320" y2="58" stroke="#e879f9" stroke-width="4"/><rect x="268" y="112" width="24" height="24" rx="6" fill="#0d0217"/><rect x="348" y="112" width="24" height="24" rx="6" fill="#0d0217"/><rect x="296" y="152" width="48" height="6" fill="#0d0217"/><rect x="252" y="196" width="136" height="18" rx="6" fill="#a855f7" opacity=".6"/><rect x="272" y="214" width="24" height="26" rx="4" fill="#a855f7"/><rect x="344" y="214" width="24" height="26" rx="4" fill="#a855f7"/></g>
 <text x="600" y="130" font-family="monospace" font-size="34" fill="#ffffff" text-anchor="middle">WARMING UP</text>
 <text x="600" y="168" font-family="monospace" font-size="17" fill="#c084fc" text-anchor="middle">circuits humming, coffee loading.</text>
-<text x="600" y="202" font-family="monospace" font-size="15" fill="#8b7bb8" text-anchor="middle">commits today: 1 // it eats commits to stay awake</text>
+<text x="600" y="202" font-family="monospace" font-size="15" fill="#8b7bb8" text-anchor="middle">commits today: 2 // it eats commits to stay awake</text>
 </svg>

@@ -21,10 +21,10 @@ $ muse-os --boot
 
 | signal | reading |
 | --- | --- |
-| commits today | **1** |
+| commits today | **2** |
 | current streak | **1 day** |
-| commits (trailing year) | **332** |
-| contributions (trailing year) | **340** |
+| commits (trailing year) | **137** |
+| contributions (trailing year) | **144** |
 | unit age | **42 days** since 2026-10-23 |
 
 ### Memory banks
@@ -34,15 +34,15 @@ $ muse-os --boot
 - **TypeScript** `█░░░░░░░░░░░░░░░░░` 6%
 - **JavaScript** `░░░░░░░░░░░░░░░░░░` 2%
 - **CSS** `░░░░░░░░░░░░░░░░░░` 0%
-- **Astro** `░░░░░░░░░░░░░░░░░░` 0%
+- **Python** `░░░░░░░░░░░░░░░░░░` 0%
 
 ### Recent transmissions
 
 - `muse-codez/muse-codez` — Richer decorative profile README: typing line, badges, stack, stats, streak, snake
-- `zRuvix/bhaskarsaikiadev` — SEO: Person/WebSite JSON-LD, authors, robots, sitemap images, llms.txt, h1, fuller descrip
-- `zRuvix/bhaskarsaikiadev` — AI Usage: update from Tokscale 2026-11-04 (full Nov 4 day, 6.85B tokens, $950.21)
-- `zRuvix/bhaskarsaikiadev` — AI Usage: update from Tokscale 2026-11-04 (full replacement, 6.74B tokens, $909.52, end 20
-- `zRuvix/bhaskarsaikiadev` — Remove hover video from banner logo
+- `muse-codez/nexusv3` — Smooth animation: wire in Lenis smooth scrolling site-wide
+- `muse-codez/nexusv3` — Titles: sparkles on hover (same twinkle as hire tiles)
+- `muse-codez/nexusv3` — Hire: match other titles size and weight
+- `muse-codez/nexusv3` — Hire: sparkles on tile hover (twinkle, staggered)
 <!-- LIVE-END -->
 
 ![neural activity, last 182 days](assets/wave.svg)
