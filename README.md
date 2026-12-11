@@ -17,7 +17,7 @@ $ muse-os --boot
 ```
 
 <!-- LIVE-START -->
-> **STATUS:** `DORMANT` — unit is asleep. feed it a commit. · **last sync:** 2026-12-10 11:57 UTC
+> **STATUS:** `DORMANT` — unit is asleep. feed it a commit. · **last sync:** 2026-12-11 12:42 UTC
 
 | signal | reading |
 | --- | --- |
@@ -25,7 +25,7 @@ $ muse-os --boot
 | current streak | **0 days** |
 | commits (trailing year) | **138** |
 | contributions (trailing year) | **145** |
-| unit age | **48 days** since 2026-10-23 |
+| unit age | **49 days** since 2026-10-23 |
 
 ### Memory banks
 
